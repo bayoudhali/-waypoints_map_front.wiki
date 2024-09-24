@@ -77,4 +77,21 @@ This architectural blueprint for a React project demonstrates a well-organized a
 ### State Management:
 * MobX is used to manage the application state across components, providing reactive updates to the user interface.
 
+## 7. Version Control
+The project follows a standardized commit message format using Commitizen to ensure consistent and readable commit messages.
+
+### To push the code:
+1. Stage your changes:
+
+`git add .`
+
+2. Create a commit using Commitizen by running:
+
+`yarn run commit`
+
+This will guide you through a series of prompts to format your commit message properly.
+
+3. Push the commit to the repository:
+
+`git push origin <branch-name>`
 
