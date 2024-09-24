@@ -7,8 +7,6 @@ This is a frontend application for managing routes composed of waypoints, where 
 * Edit waypoint positions via text inputs or directly on the map using drag-and-drop.
 * Add or delete waypoints.
 
-No persistence is required, and the list of waypoints is managed locally within the React application.
-
 ## 2. Libraries and Technologies Used
 
 * React: Frontend framework.
