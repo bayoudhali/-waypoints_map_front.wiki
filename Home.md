@@ -61,3 +61,20 @@ This is a frontend application for managing routes composed of waypoints, where 
 ![image](https://github.com/user-attachments/assets/ea099719-9912-4227-9356-9c9da0eded61)
 
 This architectural blueprint for a React project demonstrates a well-organized and efficient structure where reusable components, built with TypeScript interfaces and styled using Sass, form the foundation. These components are utilized by various pages, which then communicate with the MobX store. The store acts as the **single source of truth**, ensuring consistent and centralized state management across the application. Service functions, invoked by the store, handle the logic and processing needed before interacting with external APIs. This flow ensures a clear separation of concerns, promotes reusability, and maintains a robust and scalable architecture, enhancing both development and maintenance efficiency.
+
+## 6. Usage
+
+### Adding a Route:
+* Navigate to the "Add Route" section.
+* Enter the route name and add at least two waypoints with latitude and longitude coordinates.
+
+### Editing Waypoints:
+* You can edit waypoints directly on the map using drag-and-drop, or by adjusting the latitude and longitude values through text inputs.
+
+### Map Functionality:
+* The map is rendered using Leaflet and React-Leaflet. Waypoints are displayed and can be manipulated visually.
+
+### State Management:
+* MobX is used to manage the application state across components, providing reactive updates to the user interface.
+
+
