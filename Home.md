@@ -52,6 +52,10 @@ This is a frontend application for managing routes composed of waypoints, where 
 
 ![image](https://github.com/user-attachments/assets/4722020d-8f65-460a-9924-b61f245d40c3)
 
+* **Component-based architecture:** The application is built using a modular approach where each UI component is self-contained.
+* **MobX for state management:** State is centralized and managed through MobX stores, allowing for reactivity and cleaner code.
+* **Separation of concerns:** Services handle business logic and API interactions, while components focus on rendering UI elements.
+
 ## 5. Design Pattern
 
 ![image](https://github.com/user-attachments/assets/ea099719-9912-4227-9356-9c9da0eded61)
